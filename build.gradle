@@ -22,6 +22,11 @@ dependencies {
     implementation 'org.springframework.boot:spring-boot-starter'
     testImplementation 'org.springframework.boot:spring-boot-starter-test'
     testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+
+    implementation platform('io.temporal:temporal-bom:1.31.0')
+    implementation 'io.temporal:temporal-spring-boot-starter'
+
+    testImplementation 'io.temporal:temporal-testing'
 }
 
 tasks.named('test') {
